@@ -1,0 +1,22 @@
+# Runtime
+starlette>=0.37
+uvicorn[standard]>=0.29      # [standard] brings `websockets` for the WebSocket feed
+requests>=2.31
+pydantic>=2.6
+python-dotenv>=1.0
+PyYAML>=6.0
+lxml>=5.0
+pdfplumber>=0.11
+pypdfium2>=4.28
+numpy>=1.24                  # vector search (falls back to pure Python without it)
+# Browser-grade TLS fingerprint. NSE (Akamai) often rejects python-requests by its
+# TLS handshake even with perfect headers; curl_cffi impersonates Chrome.
+curl_cffi>=0.7
+
+# OCR fallback for scanned PDFs (also install the Tesseract binary, see README)
+pytesseract>=0.3.10
+Pillow>=10.0
+
+# Tests
+pytest>=8.0
+reportlab>=4.0               # only used to build test fixture PDFs

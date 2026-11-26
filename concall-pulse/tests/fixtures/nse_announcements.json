@@ -1,0 +1,36 @@
+[
+  {
+    "symbol": "ACMEWID",
+    "desc": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "dt": "24102026181502",
+    "attchmntFile": "https://nsearchives.nseindia.com/corporate/ACMEWID_24102026181502_Transcript_Q2FY27.pdf",
+    "sm_name": "Acme Widgets Limited",
+    "sm_isin": "INE999Z01011",
+    "an_dt": "24-Oct-2026 18:15:02",
+    "sort_date": "2026-10-24 18:15:02",
+    "seq_id": "107000001",
+    "smIndustry": "Industrial Machinery",
+    "attchmntText": "Acme Widgets Limited has informed the Exchange about Transcript of the earnings conference call held on October 20, 2026.",
+    "hasXbrl": true
+  },
+  {
+    "symbol": "ACMEWID",
+    "desc": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "dt": "20102026200101",
+    "attchmntFile": "https://nsearchives.nseindia.com/corporate/ACMEWID_20102026200101_Audio.pdf",
+    "sm_name": "Acme Widgets Limited",
+    "sm_isin": "INE999Z01011",
+    "an_dt": "20-Oct-2026 20:01:01",
+    "seq_id": "106900001",
+    "attchmntText": "Acme Widgets Limited has informed the Exchange about audio recording of the earnings call."
+  },
+  {
+    "symbol": "OTHERCO",
+    "desc": "Board Meeting Intimation",
+    "an_dt": "24-Oct-2026 10:00:00",
+    "attchmntFile": "https://nsearchives.nseindia.com/corporate/OTHERCO_bm.pdf",
+    "sm_name": "Other Company Limited",
+    "seq_id": "107000002",
+    "attchmntText": "Other Company Limited has informed the Exchange about board meeting."
+  }
+]

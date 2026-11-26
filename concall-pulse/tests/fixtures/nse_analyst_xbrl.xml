@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbrli:xbrl xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:in-capmkt="http://www.sebi.gov.in/xbrl/in-capmkt">
+  <in-capmkt:NameOfTheCompany contextRef="c1">Acme Widgets Limited</in-capmkt:NameOfTheCompany>
+  <in-capmkt:NSESymbol contextRef="c1">ACMEWID</in-capmkt:NSESymbol>
+  <in-capmkt:ScripCode contextRef="c1">599999</in-capmkt:ScripCode>
+  <in-capmkt:ISIN contextRef="c1">INE999Z01011</in-capmkt:ISIN>
+  <in-capmkt:TypeOfEvent contextRef="c1">Transcript of analyst / investor call</in-capmkt:TypeOfEvent>
+  <in-capmkt:DateOfOccurrenceOfEventOrInformation contextRef="c1">2026-10-20</in-capmkt:DateOfOccurrenceOfEventOrInformation>
+  <in-capmkt:WhetherAdvertisingIsRequired contextRef="c1">No</in-capmkt:WhetherAdvertisingIsRequired>
+</xbrli:xbrl>

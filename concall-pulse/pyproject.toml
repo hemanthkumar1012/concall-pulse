@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "concall-pulse"
+version = "1.1.0"
+description = "Real-time pipeline: NSE/BSE earnings-call transcripts -> grounded Gemini summaries -> REST + WebSocket + UI"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "V. Hemanth Kumar" }]
+dependencies = [
+  "starlette>=0.37",
+  "uvicorn[standard]>=0.29",
+  "requests>=2.31",
+  "pydantic>=2.6",
+  "python-dotenv>=1.0",
+  "PyYAML>=6.0",
+  "lxml>=5.0",
+  "pdfplumber>=0.11",
+  "pypdfium2>=4.28",
+  "numpy>=1.24",
+  "curl_cffi>=0.7",
+  "pytesseract>=0.3.10",
+  "Pillow>=10.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "reportlab>=4.0"]
+
+[project.scripts]
+concall = "concall.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["concall*"]
+
+[tool.setuptools.package-data]
+concall = ["serve/static/*"]

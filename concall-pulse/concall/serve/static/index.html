@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Concall Pulse · NSE/BSE earnings-call summaries</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234fb3a5'/%3E%3Ctext x='16' y='21' font-size='14' text-anchor='middle' font-family='sans-serif' font-weight='800' fill='%2307110f'%3ECP%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">CP</div>
+      <div>
+        <div class="title">Concall Pulse</div>
+        <div class="subtitle">NSE + BSE earnings-call transcripts, summarised the moment they are filed</div>
+      </div>
+    </div>
+    <form id="search-form" class="global-search" autocomplete="off">
+      <input id="global-search" type="search" placeholder="Search or ask across all calls, e.g. rural demand outlook">
+    </form>
+    <div class="status">
+      <span id="ws-status" class="chip chip-wait" title="WebSocket feed">connecting…</span>
+      <span id="watch-status" class="chip" title="Exchange watcher">watcher</span>
+      <span id="llm-status" class="chip" title="Gemini summariser">LLM</span>
+      <button id="btn-filings" class="btn ghost">Filings</button>
+      <button id="btn-backfill" class="btn">Backfill</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <input id="search" class="search" type="search" placeholder="Search company, symbol, sector…" autocomplete="off">
+      <div id="company-list" class="company-list"></div>
+    </aside>
+
+    <main id="main" class="main">
+      <div class="empty">
+        <h2>Waiting for transcripts</h2>
+        <p>The watcher polls NSE and BSE continuously. New concall transcripts are downloaded, extracted,
+          summarised and pushed here over the WebSocket feed as they land.</p>
+      </div>
+    </main>
+
+    <aside class="feed">
+      <div class="feed-head">
+        <h3>Live feed</h3>
+        <span id="feed-count" class="muted">0 events</span>
+      </div>
+      <div id="pipeline-counts" class="counts"></div>
+      <ul id="feed" class="feed-list"></ul>
+    </aside>
+  </div>
+
+  <div id="toasts" class="toasts"></div>
+
+  <dialog id="backfill-dialog" class="dialog">
+    <form method="dialog" id="backfill-form">
+      <h3>Backfill historical concalls</h3>
+      <p class="muted">Fetch past transcripts for the selected companies (on demand). Already processed filings are skipped.</p>
+      <div id="backfill-companies" class="check-grid"></div>
+      <label class="row">Look back <input id="backfill-days" type="number" min="7" max="1500" value="120"> days</label>
+      <label class="row">Only the latest <input id="backfill-calls" type="number" min="0" max="40" value="2"> call(s) per company (0 = all)</label>
+      <div class="dialog-actions">
+        <button value="cancel" class="btn ghost">Cancel</button>
+        <button id="backfill-go" value="go" class="btn">Start backfill</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

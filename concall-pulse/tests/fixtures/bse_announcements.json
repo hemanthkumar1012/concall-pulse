@@ -1,0 +1,36 @@
+{
+  "Table": [
+    {
+      "NEWSID": "aaaa-1111",
+      "SCRIP_CD": 599999,
+      "XML_NAME": "ANN_599999_AAAA",
+      "NEWSSUB": "Acme Widgets Ltd - 599999 - Transcript Of Earnings Call For Q2 FY27",
+      "DT_TM": "2026-10-24T18:20:11.83",
+      "NEWS_DT": "2026-10-24T18:20:11.83",
+      "ATTACHMENTNAME": "1a2b3c4d-transcript.pdf",
+      "HEADLINE": "Transcript of the earnings call held on October 20, 2026",
+      "CATEGORYNAME": "Company Update",
+      "SLONGNAME": "ACME WIDGETS LTD.",
+      "Fld_Attachsize": 0,
+      "SUBCATNAME": "Earnings Call Transcript",
+      "AUDIO_VIDEO_FILE": null,
+      "DissemDT": "2026-10-24T18:20:11.83"
+    },
+    {
+      "NEWSID": "bbbb-2222",
+      "SCRIP_CD": 588888,
+      "NEWSSUB": "Some Co Ltd - 588888 - Credit Rating",
+      "NEWS_DT": "2026-10-24T12:00:00",
+      "ATTACHMENTNAME": "x.pdf",
+      "HEADLINE": "Credit rating reaffirmed",
+      "CATEGORYNAME": "Company Update",
+      "SLONGNAME": "SOME CO LTD.",
+      "SUBCATNAME": "Credit Rating"
+    }
+  ],
+  "Table1": [
+    {
+      "ROWCNT": 2
+    }
+  ]
+}

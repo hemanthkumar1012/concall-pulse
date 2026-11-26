@@ -1,0 +1,75 @@
+# Watch-list for the real-time pipeline.
+#
+# Each company is identified on BOTH exchanges so that the same transcript filed on
+# NSE and BSE can be recognised as one event (cross-exchange de-duplication).
+# `key` is the canonical id used everywhere in the system (API, UI, file names).
+#
+# ISINs are kept for matching only. A stock split re-issues the ISIN, so the registry
+# matches on symbol OR scrip code OR ISIN and never on ISIN alone.
+#
+# Set WATCH_SCOPE=all in .env to watch every listed company instead of this list.
+
+companies:
+  - key: HDFCBANK
+    name: HDFC Bank Limited
+    nse_symbol: HDFCBANK
+    bse_code: "500180"
+    isin: INE040A01034
+    sector: Banking
+    aliases: [HDFC Bank, HDFC Bank Ltd]
+
+  - key: INFY
+    name: Infosys Limited
+    nse_symbol: INFY
+    bse_code: "500209"
+    isin: INE009A01021
+    sector: IT Services
+    aliases: [Infosys, Infosys Ltd]
+
+  - key: MARUTI
+    name: Maruti Suzuki India Limited
+    nse_symbol: MARUTI
+    bse_code: "532500"
+    isin: INE585B01010
+    sector: Automobiles
+    aliases: [Maruti Suzuki, Maruti Suzuki India Ltd]
+
+  - key: SUNPHARMA
+    name: Sun Pharmaceutical Industries Limited
+    nse_symbol: SUNPHARMA
+    bse_code: "524715"
+    isin: INE044A01036
+    sector: Pharmaceuticals
+    aliases: [Sun Pharma, Sun Pharmaceutical Industries Ltd]
+
+  - key: LT
+    name: Larsen & Toubro Limited
+    nse_symbol: LT
+    bse_code: "500510"
+    isin: INE018A01030
+    sector: Capital Goods & Infrastructure
+    aliases: [Larsen and Toubro, L&T, Larsen & Toubro Ltd]
+
+  - key: ASIANPAINT
+    name: Asian Paints Limited
+    nse_symbol: ASIANPAINT
+    bse_code: "500820"
+    isin: INE021A01026
+    sector: Consumer Durables (Paints)
+    aliases: [Asian Paints, Asian Paints Ltd]
+
+  - key: ITC
+    name: ITC Limited
+    nse_symbol: ITC
+    bse_code: "500875"
+    isin: INE154A01025
+    sector: FMCG
+    aliases: [ITC Ltd]
+
+  - key: BHARTIARTL
+    name: Bharti Airtel Limited
+    nse_symbol: BHARTIARTL
+    bse_code: "532454"
+    isin: INE397D01024
+    sector: Telecom
+    aliases: [Bharti Airtel, Airtel, Bharti Airtel Ltd]

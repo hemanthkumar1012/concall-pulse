@@ -1,0 +1,778 @@
+{
+  "schema_version": "2.1",
+  "id": "INFY-Q1FY27-3",
+  "company": "Infosys Limited",
+  "company_key": "INFY",
+  "scrip_code": "500209",
+  "nse_symbol": "INFY",
+  "isin": "INE009A01021",
+  "sector": "IT Services",
+  "quarter": "Q1 FY27",
+  "fiscal_year": "FY27",
+  "call_date": "2026-07-23",
+  "source": "BSE",
+  "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/95f8af86-dc92-49dc-a7cf-ecce287f8cce.pdf",
+  "source_kind": "transcript",
+  "provisional": false,
+  "sources": [
+    {
+      "exchange": "BSE",
+      "announcement_id": "BSE:3cf73f6e-c45e-4f2e-bef8-068f2baf4464",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/95f8af86-dc92-49dc-a7cf-ecce287f8cce.pdf",
+      "filed_at": "2026-07-28T20:33:13.397000+05:30"
+    }
+  ],
+  "tldr": [
+    {
+      "text": "Infosys revised its FY constant currency revenue growth guidance downward to 1.5% to 3% due to macro uncertainty and uneven demand.",
+      "evidence": [
+        {
+          "quote": "With our Q1 results and a view for the rest of the financial year, we are changing our revenue growth guidance to 1.5% to 3% Y-on-Y growth in constant currency terms",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "Overall, we continue to see the macro environment remaining uncertain. With our Q1 results and a view for the rest of the financial year, we are changing our revenue growth guidance to 1.5% to 3% Y-on-Y growth in constant currency terms",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "With our Q1 results and a view of the rest of the financial year, we have changed our revenue growth guidance to 1.5% to 3% Y-on-Y growth in constant currency terms",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "text": "Q1 revenue grew 2.4% year-on-year and 1% quarter-on-quarter in constant currency terms, with operating margins at 21.1%.",
+      "evidence": [
+        {
+          "quote": "Our revenue growth for Q1 was at 2.4% Y-on-Y and 1% Q-on-Q in constant currency terms",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "Our large deals, $3.6 bn at 61% net new, operating margin at 21.1%, free cash flow at $955 mn",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "Operating margin improved by 20 bps sequentially to 21.1",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "text": "The company announced that CEO Salil Parekh's term ends March 31, 2027, with Ashiss Dash appointed as successor effective April 1, 2027.",
+      "evidence": [
+        {
+          "quote": "Salil's term comes to an end on March 31, 2027. Infosys has been looking at his succession. And today, I am delighted to tell you that the Board has appointed his successor, our new CEO, who will take over on April 1, 2027",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "text": "Management reported continued challenges in the Retail and Communication segments while Financial Services and Energy/Utilities are expected to outpace company average growth.",
+      "evidence": [
+        {
+          "quote": "for example, Financial Services, we see the growth in that part of our business will be higher than the average growth within the company",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "In Energy, Utilities part of our business, we will see something similar",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "So only two segments that continue to see challenges is Communication and Retail from that perspective",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    }
+  ],
+  "management_commentary": [
+    {
+      "text": "Salil Parekh's term as CEO concludes on March 31, 2027, with Ashiss Dash succeeding him starting April 1, 2027.",
+      "evidence": [
+        {
+          "quote": "Salil's term comes to an end on March 31, 2027. Infosys has been looking at his succession. And today, I am delighted to tell you that the Board has appointed his successor, our new CEO, who will take over on April 1, 2027",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "text": "Infosys decided against entering the AI infrastructure and data center business after a balance sheet review.",
+      "evidence": [
+        {
+          "quote": "in fact, we have internally reviewed what we want to do in terms of our balance sheet. We have had a discussion with the management team and also with our Board. And we have decided to not do anything in that space at this stage",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "text": "Clients continue prioritizing investments in AI, modernization, cloud, and productivity while remaining selective with discretionary spending.",
+      "evidence": [
+        {
+          "quote": "Clients continue to prioritize investments in AI, modernization, cloud and productivity initiatives while remaining selective in discretionary spending",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "text": "Gross margins improved by 60 basis points sequentially despite lower-than-expected growth.",
+      "evidence": [
+        {
+          "quote": "Despite lower-than-expected growth, gross margins improved by 60 bps sequentially",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "text": "Utilization excluding trainees rose 1.9% sequentially to 84.9% due to a strong focus on operational efficiency.",
+      "evidence": [
+        {
+          "quote": "Our tight focus on improving operational efficiency led to utilization, excluding trainees, improving by 1.9% to 84.9",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "text": "DSO reduced by 4 days sequentially to 63 days, and the balance sheet remains strong and debt-free.",
+      "evidence": [
+        {
+          "quote": "DSO reduced by 4 days sequentially to 63",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "Our balance sheet continues to be strong and debt-free",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "text": "Attrition increased slightly to 13%, remaining in line with Q1 seasonality.",
+      "evidence": [
+        {
+          "quote": "Attrition increased slightly to 13% versus 12.6% sequentially, in-line with Q1 seasonality",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "text": "Management views other companies launching AI services as a positive reaffirmation of Infosys's long-term relevance.",
+      "evidence": [
+        {
+          "quote": "I see that as a positive for Infosys because it reconfirms that what we do and now with the AI revenue growth that we are demonstrating, that we have sort of relevance, for the long term for our clients",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    }
+  ],
+  "guidance": [
+    {
+      "text": "Infosys revised its FY constant currency revenue growth guidance to 1.5% to 3%.",
+      "evidence": [
+        {
+          "quote": "With our Q1 results and a view for the rest of the financial year, we are changing our revenue growth guidance to 1.5% to 3% Y-on-Y growth in constant currency terms",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "With our Q1 results and a view of the rest of the financial year, we have changed our revenue growth guidance to 1.5% to 3% Y-on-Y growth in constant currency terms",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ],
+      "metric": "revenue growth",
+      "target": "1.5% to 3% Y-on-Y growth",
+      "timeframe": "rest of the financial year"
+    },
+    {
+      "text": "Operating margin guidance was maintained at 20% to 22%.",
+      "evidence": [
+        {
+          "quote": "Our operating margin guidance remains the same at 20% to 22% operating margin",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "Our operating margin guidance remains the same at 20% to 22",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ],
+      "metric": "operating margin",
+      "target": "20% to 22%",
+      "timeframe": "financial year"
+    },
+    {
+      "text": "Financial Services and EURS are expected to deliver higher than company average growth for the rest of the year.",
+      "evidence": [
+        {
+          "quote": "Financial Services and EURS, both we expect to deliver higher than the company average going forward or for the rest of the year",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "FS and EURS are expected to grow higher than the company average",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ],
+      "metric": "segment growth",
+      "target": "higher than company average",
+      "timeframe": "for the rest of the year"
+    },
+    {
+      "text": "Infosys plans to recruit 20,000 college graduates this year.",
+      "evidence": [
+        {
+          "quote": "This year, we have a plan to recruit 20,000 college graduates",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ],
+      "metric": "hiring",
+      "target": "20,000 college graduates",
+      "timeframe": "this year"
+    },
+    {
+      "text": "Effective tax rate for the year is expected to be in the range of 29% to 30%.",
+      "evidence": [
+        {
+          "quote": "We expect effective tax rate for the year to be in the range of 29% to 30",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ],
+      "metric": "effective tax rate",
+      "target": "29% to 30%",
+      "timeframe": "the year"
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment": "Financial Services",
+      "notes": "Expected to grow higher than the average growth within the company.",
+      "evidence": [
+        {
+          "quote": "for example, Financial Services, we see the growth in that part of our business will be higher than the average growth within the company",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "FS and EURS are expected to grow higher than the company average",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "segment": "Energy and Utilities",
+      "notes": "Expected to see growth similar to Financial Services.",
+      "evidence": [
+        {
+          "quote": "In Energy, Utilities part of our business, we will see something similar",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "Financial Services and EURS, both we expect to deliver higher than the company average going forward or for the rest of the year",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "segment": "Retail",
+      "notes": "Continues to experience constraints and challenges with no pickup in growth yet.",
+      "evidence": [
+        {
+          "quote": "We still see, for example, in Retail, some constraints in terms of the growth that we are not yet seeing the pickup in that",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "So only two segments that continue to see challenges is Communication and Retail from that perspective",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "segment": "Manufacturing",
+      "notes": "Grew very well at close to 1.5% or slightly over 1.5% despite an impact from a large client.",
+      "evidence": [
+        {
+          "quote": "Manufacturing, while we had an impact coming from one of the clients which we had called out last quarter as well, despite that Manufacturing has grown very well at close to 1.5% or slightly over 1.5% (Editor's comment: CC growth 1",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "Growth in Manufacturing continues to be impacted due to lower revenue from a large client",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "segment": "Communication",
+      "notes": "Continues to see challenges alongside Retail.",
+      "evidence": [
+        {
+          "quote": "So only two segments that continue to see challenges is Communication and Retail from that perspective",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "segment": "Life Sciences",
+      "notes": "Will see benefits coming on the back of the acquisition in Healthcare and Life Sciences.",
+      "evidence": [
+        {
+          "quote": "Life Sciences, we will see benefit coming on the back of the acquisition in Healthcare and Life Sciences",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "revenue growth",
+      "value": "2.4% Y-on-Y and 1% Q-on-Q",
+      "period": "Q1",
+      "change": null,
+      "context": null,
+      "evidence": [
+        {
+          "quote": "Our revenue growth for Q1 was at 2.4% Y-on-Y and 1% Q-on-Q in constant currency terms",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "metric": "AI services revenue share",
+      "value": "8.2%",
+      "period": "Q1",
+      "change": null,
+      "context": null,
+      "evidence": [
+        {
+          "quote": "Our AI services revenue was 8.2% of overall revenue in Q1",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "Our AI revenue momentum is very strong with AI revenues at 8.2% of our overall revenues, growing at a strong double-digit sequentially over the last many quarters",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "metric": "large deals TCV",
+      "value": "$3.6 bn",
+      "period": "Q1",
+      "change": null,
+      "context": null,
+      "evidence": [
+        {
+          "quote": "Our large deals, $3.6 bn at 61% net new, operating margin at 21.1%, free cash flow at $955 mn",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "Large deal wins were strong at $3.6 bn with high net new of 61%, reflecting the relevance of our value proposition",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "metric": "large deals net new share",
+      "value": "61%",
+      "period": "Q1",
+      "change": null,
+      "context": null,
+      "evidence": [
+        {
+          "quote": "Our large deals, $3.6 bn at 61% net new, operating margin at 21.1%, free cash flow at $955 mn",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "Large deal wins were strong at $3.6 bn with high net new of 61%, reflecting the relevance of our value proposition",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "metric": "operating margin",
+      "value": "21.1%",
+      "period": "Q1",
+      "change": null,
+      "context": null,
+      "evidence": [
+        {
+          "quote": "Our large deals, $3.6 bn at 61% net new, operating margin at 21.1%, free cash flow at $955 mn",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "Operating margin improved by 20 bps sequentially to 21.1",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "metric": "free cash flow",
+      "value": "$955 mn",
+      "period": "Q1",
+      "change": null,
+      "context": null,
+      "evidence": [
+        {
+          "quote": "Our large deals, $3.6 bn at 61% net new, operating margin at 21.1%, free cash flow at $955 mn",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "Free cash flow was strong at $955 mn at 116.5% of net profit",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "metric": "earnings per share growth",
+      "value": "15%",
+      "period": null,
+      "change": "15% Y-on-Y",
+      "context": null,
+      "evidence": [
+        {
+          "quote": "Earnings per share were up 15% Y-on-Y in rupee terms",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "metric": "Net new business from consolidation deals",
+      "value": "$700 mn",
+      "period": null,
+      "change": null,
+      "context": null,
+      "evidence": [
+        {
+          "quote": "On the consolidation deal of the six deals that we have won, it is a $700 mn of net new business that we have won",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "metric": "College graduates recruited in first quarter",
+      "value": "4,000",
+      "period": "Q1",
+      "change": null,
+      "context": null,
+      "evidence": [
+        {
+          "quote": "We have already done almost 4,000 in the first quarter",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "In the first quarter, we have recruited over 4,000 already",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "metric": "Currency depreciation margin impact",
+      "value": "15 to 17 bps",
+      "period": null,
+      "change": null,
+      "context": null,
+      "evidence": [
+        {
+          "quote": "every 1% change in the currency or depreciation in dollar typically gives you anywhere between 15 to 17 bps on margin",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "metric": "Non-U.S. revenue share",
+      "value": "45%",
+      "period": null,
+      "change": null,
+      "context": null,
+      "evidence": [
+        {
+          "quote": "And we have roughly 45% of revenue coming from non-U.S. geography and that kind of offsets some part of the rupee depreciation benefit",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "metric": "Q1 revenues",
+      "value": "$5,082 mn",
+      "period": "Q1",
+      "change": null,
+      "context": null,
+      "evidence": [
+        {
+          "quote": "Q1 revenues were at $5,082 mn, increase of 1% sequentially and 2.4% Y-on-Y in constant currency terms",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "metric": "EPS",
+      "value": "INR19.19",
+      "period": "Q1",
+      "change": null,
+      "context": null,
+      "evidence": [
+        {
+          "quote": "EPS for the quarter stood at INR19.19, up approximately 15% year-on-year",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "metric": "Consolidated cash and cash equivalents",
+      "value": "$3.9 bn",
+      "period": "end of the quarter",
+      "change": null,
+      "context": null,
+      "evidence": [
+        {
+          "quote": "Consolidated cash and cash equivalents were at $3.9 bn at the end of the quarter after returning more than $1 bn to the shareholders through dividends",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "Ritu Singh asked about the reason for Salil's departure and guidance reduction, environment weakness, competitor pricing, H2 expectations, and AI revenue progress.",
+      "answer": "Salil Parekh explained his journey and transition, highlighted strong double-digit Q-on-Q AI growth, noted macro uncertainty and a one-time client impact, and stated normal seasonality for H2.",
+      "asked_by": "Ritu Singh",
+      "firm": "CNBC TV18",
+      "answered_by": "Salil Parekh",
+      "evidence": [
+        {
+          "quote": "Why decide to leave at a time like now, instead of perhaps looking at an extension? I wanted to understand",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "first one. External Document © 2025 Infosys Limited 5 I think you had that question collectively for some time now. We have the answer. As I look at it, I am really delighted with the role I have played here",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "question": "Reshab Shaw asked about Salil's biggest achievement, TCV conversion, and whether AI revenue is lumpy.",
+      "answer": "Salil Parekh stated that TCV conversion rates remain steady with consolidation deals converting quicker, and while AI revenue can fluctuate quarter-on-quarter, its secular trend shows strong double-digit growth.",
+      "asked_by": "Reshab Shaw",
+      "firm": "Moneycontrol",
+      "answered_by": "Salil Parekh",
+      "evidence": [
+        {
+          "quote": "On the quarterly performance, how has been the TCV conversion because that is a worry that investors have",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "On TCV conversion, we see a pretty good way of converting now. What tends to happen is like, when you have a consolidation deal, the conversion comes a little bit quicker",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "question": "Avik Das asked which macro areas led to the guidance cut, whether Infosys would enter AI infrastructure, his most challenging tenure period, and margin sustainability after hikes.",
+      "answer": "Salil Parekh explained the macro is more uneven than anticipated and noted Infosys won't enter data center building, while Jayesh Sanghrajka confirmed confidence in maintaining the 20% to 22% margin band.",
+      "asked_by": "Avik Das",
+      "firm": "Business Standard",
+      "answered_by": "Salil Parekh and Jayesh Sanghrajka",
+      "evidence": [
+        {
+          "quote": "You talked about how the macro perhaps has not improved over the last 3 months that you perhaps would have wanted to",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "I think a little bit later, Jayesh can also add a bit of colour. I think on the macro, what we see in the environment, we have had a sense that the macro was settling down",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "question": "Haripriya Suresh asked about vertical color, AI portfolio deflation, and the adoption of outcome-based pricing.",
+      "answer": "Salil Parekh noted Financial Services and Energy/Utilities are expected to grow above average while Retail faces constraints, mentioned unquantified portfolio compression, and discussed outcome-based pricing trends.",
+      "asked_by": "Haripriya Suresh",
+      "firm": "Reuters",
+      "answered_by": "Salil Parekh",
+      "evidence": [
+        {
+          "quote": "One is I wanted to get some colour on each of the verticals as well within Financial Services, Retail has seen some sort of hit this quarter as well",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "On the industries, what we see right now is, for example, Financial Services, we see the growth in that part of our business will be higher than the average growth within the company",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "The macroeconomic environment remains uncertain and uneven, prompting a downward revision in revenue growth guidance.",
+      "evidence": [
+        {
+          "quote": "Overall, we continue to see the macro environment remaining uncertain. With our Q1 results and a view for the rest of the financial year, we are changing our revenue growth guidance to 1.5% to 3% Y-on-Y growth in constant currency terms",
+          "speaker": "Transcript",
+          "turn": 0
+        },
+        {
+          "quote": "Outside of that, we continue to see the macro-environment remaining uncertain",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "text": "Communication and Retail segments continue to see challenges and lack a pickup in growth.",
+      "evidence": [
+        {
+          "quote": "So only two segments that continue to see challenges is Communication and Retail from that perspective",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "text": "Lower on-site mix presents additional headwinds compared to last year due to the derisking conscious decision.",
+      "evidence": [
+        {
+          "quote": "And if you compare to last year, we have additional headwinds coming from the lower on-site mix, as I called out in the last quarter because of our conscious decision of derisking our business model",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "text": "Uncertainty and geopolitical instability are causing client hesitancy in Financial Services.",
+      "evidence": [
+        {
+          "quote": "In Financial Services, uncertainty and geopolitical instability is causing some client' hesitancy as spending patterns are taking a more cautious approach",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "text": "Geopolitics, inflation, and tariffs are keeping consumer spend muted and budgets tightly controlled in Retail and CPG.",
+      "evidence": [
+        {
+          "quote": "In Retail and CPG, consumer spend remains muted and budgets are tightly controlled due to geopolitics, inflation and",
+          "speaker": "Transcript",
+          "turn": 0
+        }
+      ]
+    }
+  ],
+  "tone": {
+    "label": "positive",
+    "score": 0.244,
+    "llm_label": "cautious",
+    "llm_score": 0.1,
+    "lexicon": {
+      "prepared_remarks": 0.579,
+      "qa_answers": null,
+      "overall": 0.579,
+      "hedging_per_1k_words": 3.82,
+      "positive_hits": 225,
+      "negative_hits": 60
+    },
+    "rationale": "Management expressed confidence in their strategy, execution, and solid operational metrics like cash flow and large deals, but adopted a cautious posture regarding guidance revisions due to macroeconomic volatility and ongoing segment headwinds.",
+    "shift_in_qa": null,
+    "evidence": [
+      {
+        "quote": "Overall, we continue to see the macro environment remaining uncertain. With our Q1 results and a view for the rest of the financial year, we are changing our revenue growth guidance to 1.5% to 3% Y-on-Y growth in constant currency terms",
+        "speaker": "Transcript",
+        "turn": 0
+      },
+      {
+        "quote": "As we look at the rest of the year, we remain confident in our strategy, discipline in our investments and focus on delivering stronger performance",
+        "speaker": "Transcript",
+        "turn": 0
+      },
+      {
+        "quote": "Overall business environment continues to remain volatile",
+        "speaker": "Transcript",
+        "turn": 0
+      }
+    ]
+  },
+  "comparison": null,
+  "participants": {
+    "management": [],
+    "analysts": []
+  },
+  "quality": {
+    "pages": 48,
+    "words": 17549,
+    "ocr_used": false,
+    "ocr_pages": [],
+    "speaker_turns": 1,
+    "chunks": 4,
+    "facts_extracted": 93,
+    "facts_verified": 77,
+    "facts_rejected": 14,
+    "final_items": 46,
+    "final_items_dropped": 0,
+    "grounding_rate": 0.828,
+    "reduce_strategy": "single",
+    "models": {
+      "models": "gemini-3.5-flash-lite"
+    },
+    "llm_calls": 19,
+    "prompt_version": "v3",
+    "processing_seconds": 40553.13,
+    "warnings": []
+  },
+  "generated_at": "2026-11-27T12:18:14+05:30"
+}

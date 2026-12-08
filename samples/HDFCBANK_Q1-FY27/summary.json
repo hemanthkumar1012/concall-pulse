@@ -1,0 +1,533 @@
+{
+  "schema_version": "2.1",
+  "id": "HDFCBANK-Q1FY27-2",
+  "company": "HDFC Bank Limited",
+  "company_key": "HDFCBANK",
+  "scrip_code": "500180",
+  "nse_symbol": "HDFCBANK",
+  "isin": "INE040A01034",
+  "sector": "Banking",
+  "quarter": "Q1 FY27",
+  "fiscal_year": "FY27",
+  "call_date": "2026-07-18",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_24072026154746_SEintimationTranscriptofearningscall18jul2026.pdf",
+  "source_kind": "transcript",
+  "provisional": false,
+  "sources": [
+    {
+      "exchange": "NSE",
+      "announcement_id": "NSE:106709751",
+      "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_24072026154746_SEintimationTranscriptofearningscall18jul2026.pdf",
+      "filed_at": "2026-07-24T15:52:03+05:30"
+    },
+    {
+      "exchange": "BSE",
+      "announcement_id": "BSE:bdd09d50-a84f-4f03-8995-4cc68c39dc8a",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/509cc499-6cb1-4d9f-8de9-9c7de6c70eef.pdf",
+      "filed_at": "2026-07-24T15:52:36.740000+05:30"
+    }
+  ],
+  "tldr": [
+    {
+      "text": "Deposit growth exceeded historical Q1 trends, leading to market share gains on both incremental and stock bases.",
+      "evidence": [
+        {
+          "quote": "Coming to some of the accomplishments in Q1, the deposit growth continues to be relatively better than the historical Q1 trends. We continue to gain market share both on an incremental basis and on a stock basis as well",
+          "speaker": "Sashidhar Jagdishan",
+          "turn": 2
+        }
+      ]
+    },
+    {
+      "text": "Management targets a CASA ratio of 38% to 40% over time and expects long-term profit growth to meet or exceed balance sheet growth.",
+      "evidence": [
+        {
+          "quote": "For a start, the endeavor and our vision is to reach to somewhere near the pre-merger levels or just around the time of the merger, which was around 38",
+          "speaker": "Sashidhar Jagdishan",
+          "turn": 29
+        },
+        {
+          "quote": "We do think that in the longer term that the profit growth should be at or above the balance sheet growth. Yes, that's still in our plans and that's how we approach",
+          "speaker": "Srinivasan Vaidyanathan",
+          "turn": 38
+        }
+      ]
+    },
+    {
+      "text": "Key risks include intense corporate competition with thin spreads, weather-related disruptions from El Nino, and geopolitical tensions in West Asia.",
+      "evidence": [
+        {
+          "quote": "Of course, there are risks in the horizon in terms of the weather-related disruptions like El Nino and also the geopolitical situation in West Asia",
+          "speaker": "Sashidhar Jagdishan",
+          "turn": 2
+        },
+        {
+          "quote": "Competition has been very intense, both on the corporate side where the spreads continue to be very thin and we have been rather selective",
+          "speaker": "Sashidhar Jagdishan",
+          "turn": 2
+        }
+      ]
+    }
+  ],
+  "management_commentary": [
+    {
+      "text": "Deposit growth is performing better than historical Q1 trends, with granular deposit rates remaining reasonably stable while non-retail costs stay elevated.",
+      "evidence": [
+        {
+          "quote": "Coming to some of the accomplishments in Q1, the deposit growth continues to be relatively better than the historical Q1 trends. We continue to gain market share both on an incremental basis and on a stock basis as well",
+          "speaker": "Sashidhar Jagdishan",
+          "turn": 2
+        },
+        {
+          "quote": "The deposits rates on the granular side has been reasonably stable, but on the non-granular side, I think rates have continued to remain elevated",
+          "speaker": "Sashidhar Jagdishan",
+          "turn": 2
+        }
+      ]
+    },
+    {
+      "text": "Advances have maintained a strong trajectory over the last three to four quarters, and the bank is prepared to accelerate growth.",
+      "evidence": [
+        {
+          "quote": "Advances, as we had envisioned a while ago, I think we are on the verge of pressing the pedal. As you have seen, the advances have done very well over the last three, four quarters and that trajectory continues",
+          "speaker": "Sashidhar Jagdishan",
+          "turn": 2
+        }
+      ]
+    },
+    {
+      "text": "Early branch vintages are matching the productivity of legacy branches, with current branch metrics reaching INR 330 crores per branch.",
+      "evidence": [
+        {
+          "quote": "s less than INR200 crores. So the point is the branch addition at an aggregate level, the early vintages are performing to the legacy branch vintages and the legacy branch vintages are also progressing towards what a 10-plus years and a 15",
+          "speaker": "Srinivasan Vaidyanathan",
+          "turn": 11
+        },
+        {
+          "quote": "If you look at the per branch metrics, we are about INR 330 crores per branch currently",
+          "speaker": "Srinivasan Vaidyanathan",
+          "turn": 11
+        }
+      ]
+    },
+    {
+      "text": "New account acquisition was intentionally slowed to implement algorithms and guardrails against fraud and mule accounts.",
+      "evidence": [
+        {
+          "quote": "We needed to, you know, we use a fair amount of our algorithms and rule engines to try and see how we can bring in some amount of quality acquisitions over the periods of FY24, '25 and '26",
+          "speaker": "Sashidhar Jagdishan",
+          "turn": 13
+        }
+      ]
+    },
+    {
+      "text": "There is significant opportunity for deeper penetration in time deposits, as only 14% of current customers currently hold them.",
+      "evidence": [
+        {
+          "quote": "time deposit continues to be a very big opportunity because only 14% of our customers have time deposits with us. So there is an enormous opportunity for a deeper penetration on that",
+          "speaker": "Srinivasan Vaidyanathan",
+          "turn": 35
+        }
+      ]
+    },
+    {
+      "text": "Adjusted for one-time items like HDB gains and floating provisions, profit growth for the previous year was 9.8%.",
+      "evidence": [
+        {
+          "quote": "last year included certain one-timers like HDB gains and then we had a floating provision countercyclical buffer that we added and some contingent provision and so on. So adjusted for that, I think in one of our reports that we filed, it shows 9.8% profit growth",
+          "speaker": "Srinivasan Vaidyanathan",
+          "turn": 38
+        }
+      ]
+    },
+    {
+      "text": "Disbursements under the ECLGS 5.0 scheme reached INR 14,000 crores as of June 30th.",
+      "evidence": [
+        {
+          "quote": "we have already as of 30th of June had a disbursement in that scheme of close to INR14,000 crores under the ECLGS",
+          "speaker": "Kaizad Bharucha",
+          "turn": 48
+        }
+      ]
+    }
+  ],
+  "guidance": [
+    {
+      "text": "The bank aims to return the CASA ratio to pre-merger levels of approximately 38% to 40% over time.",
+      "evidence": [
+        {
+          "quote": "For a start, the endeavor and our vision is to reach to somewhere near the pre-merger levels or just around the time of the merger, which was around 38",
+          "speaker": "Sashidhar Jagdishan",
+          "turn": 29
+        }
+      ],
+      "metric": "CASA ratio",
+      "target": "38% to 40%",
+      "timeframe": "over time"
+    },
+    {
+      "text": "Management expects profit growth to be at or above balance sheet growth in the longer term.",
+      "evidence": [
+        {
+          "quote": "We do think that in the longer term that the profit growth should be at or above the balance sheet growth. Yes, that's still in our plans and that's how we approach",
+          "speaker": "Srinivasan Vaidyanathan",
+          "turn": 38
+        }
+      ],
+      "metric": "Profit growth",
+      "target": "At or above balance sheet growth",
+      "timeframe": "Longer term"
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment": "Corporate and Wholesale",
+      "notes": "Advances in this segment grew by approximately 18%.",
+      "evidence": [
+        {
+          "quote": "we have seen, very good growth happen in our corporate and wholesale segment. We've seen that grow at about 18",
+          "speaker": "Kaizad Bharucha",
+          "turn": 48
+        }
+      ]
+    },
+    {
+      "segment": "MSME",
+      "notes": "Business banking, the largest component of the MSME segment, grew by 22.3%.",
+      "evidence": [
+        {
+          "quote": "We've also continued to see very good growth come in our MSME segment and out over there, we have seen a business banking which is the largest component of our MSME segment grow at 22.3% this year",
+          "speaker": "Kaizad Bharucha",
+          "turn": 48
+        }
+      ]
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "CASA ratio",
+      "value": "34%",
+      "period": null,
+      "change": null,
+      "context": null,
+      "evidence": [
+        {
+          "quote": "one of the biggest aspects post the merger is that sharp decline in CASA down to 34",
+          "speaker": "Suresh Ganapathy",
+          "turn": 37
+        }
+      ]
+    },
+    {
+      "metric": "Customer relationships",
+      "value": "102 million",
+      "period": null,
+      "change": null,
+      "context": null,
+      "evidence": [
+        {
+          "quote": "we are more than 100 million, 101 million, 102 million customer relationships",
+          "speaker": "Srinivasan Vaidyanathan",
+          "turn": 38
+        }
+      ]
+    },
+    {
+      "metric": "Retail asset mix",
+      "value": "52%",
+      "period": null,
+      "change": null,
+      "context": null,
+      "evidence": [
+        {
+          "quote": "Today we are at a 52% retail mix",
+          "speaker": "Srinivasan Vaidyanathan",
+          "turn": 21
+        }
+      ]
+    },
+    {
+      "metric": "Per branch metrics",
+      "value": "INR 330 crores",
+      "period": "current",
+      "change": null,
+      "context": null,
+      "evidence": [
+        {
+          "quote": "If you look at the per branch metrics, we are about INR 330 crores per branch currently",
+          "speaker": "Srinivasan Vaidyanathan",
+          "turn": 11
+        }
+      ]
+    },
+    {
+      "metric": "Per branch metrics",
+      "value": "INR 266 crores",
+      "period": "FY'23",
+      "change": null,
+      "context": null,
+      "evidence": [
+        {
+          "quote": "And if you go back to the FY'23 time period, we were INR 266 crores per branch",
+          "speaker": "Srinivasan Vaidyanathan",
+          "turn": 11
+        }
+      ]
+    },
+    {
+      "metric": "Provision coverage ratio",
+      "value": "66%",
+      "period": null,
+      "change": null,
+      "context": null,
+      "evidence": [
+        {
+          "quote": "See, the overall coverage that you see now is 66%, right",
+          "speaker": "Srinivasan Vaidyanathan",
+          "turn": 49
+        }
+      ]
+    },
+    {
+      "metric": "Borrowing maturities",
+      "value": "INR 40,000 crores to INR 50,000 crores",
+      "period": "Next couple of years",
+      "change": null,
+      "context": null,
+      "evidence": [
+        {
+          "quote": "You'll see that INR40,000 crores or INR50,000 crores over the next couple of years you'll see that",
+          "speaker": "Srinivasan Vaidyanathan",
+          "turn": 43
+        },
+        {
+          "quote": "in few short direct questions. One, can you quantify how much of the bonds are maturing this year and probably this quarter? And what is the rate differential, what is the rate benefit you are getting on the maturing bonds",
+          "speaker": "Abhishek Murarka",
+          "turn": 42
+        },
+        {
+          "quote": "You'll see that INR40,000 crores or INR50,000 crores over the next couple of years you'll see that. And it does have a differential in rate. It's a little more than 7%, if you get a retail, it could be",
+          "speaker": "Srinivasan Vaidyanathan",
+          "turn": 43
+        }
+      ]
+    },
+    {
+      "metric": "ECLGS 5.0 disbursements",
+      "value": "INR 14,000 crores",
+      "period": "As of 30th June",
+      "change": null,
+      "context": null,
+      "evidence": [
+        {
+          "quote": "we have already as of 30th of June had a disbursement in that scheme of close to INR14,000 crores under the ECLGS",
+          "speaker": "Kaizad Bharucha",
+          "turn": 48
+        }
+      ]
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "Have margins bottomed out and what is the status of the Whole-Time Director appointment?",
+      "answer": "Management identified cost of funds as the primary margin opportunity, with a potential 40 to 50 basis point benefit depending on liquidity. The director appointment is currently being processed by the Board.",
+      "asked_by": "Mahrukh Adajania",
+      "firm": "Tara Capital Partners",
+      "answered_by": "Srinivasan Vaidyanathan",
+      "evidence": [
+        {
+          "quote": "My first question is on margins. Do you think margins have bottomed out now? That's my first question. And, what are the headwinds or tailwinds for margins? How would the FCNR mobilization impact them",
+          "speaker": "Mahrukh Adajania",
+          "turn": 5
+        },
+        {
+          "quote": "There are two aspects as you know, one, the cost of funds is the biggest opportunity on the margin where compared to our historical norms as well as compared to what we have seen in the industry as such, there can be 40, 50 basis points change, but it is not going to change in a hurry",
+          "speaker": "Srinivasan Vaidyanathan",
+          "turn": 6
+        }
+      ]
+    },
+    {
+      "question": "Why has incremental market share for savings accounts flatlined despite branch additions?",
+      "answer": "The slowdown in account acquisition was a deliberate strategy to filter for quality and prevent fraud/mule accounts; meanwhile, early branch vintages are performing at legacy productivity levels.",
+      "asked_by": "Pranav Gundlapalle",
+      "firm": "Bernstein",
+      "answered_by": "Srinivasan Vaidyanathan",
+      "evidence": [
+        {
+          "quote": "Question is largely on the branch network where we had a big boost in FY22, '23. Do you think all the branches that were added in that period are scaling up the way or have scaled up the way you would have initially expected",
+          "speaker": "Pranav Gundlapalle",
+          "turn": 10
+        },
+        {
+          "quote": "Yes. I'll first talk about the branch as such, right, from a branch vintage model. Yes, about close to 40% of the branches are less than 5 years and yes, those time period that you mentioned, we did make a significant addition to branches",
+          "speaker": "Srinivasan Vaidyanathan",
+          "turn": 11
+        }
+      ]
+    },
+    {
+      "question": "Can you quantify the benefit from maturing bonds and the impact of the ECL transition?",
+      "answer": "Approximately INR 40,000 to INR 50,000 crores in borrowings mature over the next two years, offering a 100 to 125 bps rate benefit when replaced by time deposits. The ECL transition impact is not expected to be material.",
+      "asked_by": "Abhishek Murarka",
+      "firm": "HSBC",
+      "answered_by": "Srinivasan Vaidyanathan",
+      "evidence": [
+        {
+          "quote": "in few short direct questions. One, can you quantify how much of the bonds are maturing this year and probably this quarter? And what is the rate differential, what is the rate benefit you are getting on the maturing bonds",
+          "speaker": "Abhishek Murarka",
+          "turn": 42
+        },
+        {
+          "quote": "You'll see that INR40,000 crores or INR50,000 crores over the next couple of years you'll see that. And it does have a differential in rate. It's a little more than 7%, if you get a retail, it could be",
+          "speaker": "Srinivasan Vaidyanathan",
+          "turn": 43
+        }
+      ]
+    },
+    {
+      "question": "How much has the cost of funds changed and which segments will drive future growth?",
+      "answer": "Cost of funds remained flat sequentially but decreased 40 to 50 basis points year-on-year. Growth is expected to be driven by retail, mid-market, and corporate segments.",
+      "asked_by": "Piran Engineer",
+      "firm": "CLSA India",
+      "answered_by": "Srinivasan Vaidyanathan",
+      "evidence": [
+        {
+          "quote": "Firstly, just on cost of funds, can you highlight how much cost of funds are down quarter-on-quarter as well as year-on-year",
+          "speaker": "Piran Engineer",
+          "turn": 56
+        },
+        {
+          "quote": "Sequential quarter I think it's almost there flat a couple of basis points plusminus, it's within the range. And over a period of a year, I think it's about call it 40, 50 basis points",
+          "speaker": "Srinivasan Vaidyanathan",
+          "turn": 57
+        }
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Weather-related disruptions, specifically the impact of El Nino, which may affect performance in the third quarter.",
+      "evidence": [
+        {
+          "quote": "Of course, there are risks in the horizon in terms of the weather-related disruptions like El Nino and also the geopolitical situation in West Asia",
+          "speaker": "Sashidhar Jagdishan",
+          "turn": 2
+        },
+        {
+          "quote": "Yes, we have to wait for the full impact of the El Niño and see because that does have a bearing which plays out in the third quarter of the financial year",
+          "speaker": "Kaizad Bharucha",
+          "turn": 48
+        }
+      ]
+    },
+    {
+      "text": "Geopolitical instability in West Asia.",
+      "evidence": [
+        {
+          "quote": "Of course, there are risks in the horizon in terms of the weather-related disruptions like El Nino and also the geopolitical situation in West Asia",
+          "speaker": "Sashidhar Jagdishan",
+          "turn": 2
+        }
+      ]
+    },
+    {
+      "text": "Intense competition in the corporate segment leading to thin spreads.",
+      "evidence": [
+        {
+          "quote": "Competition has been very intense, both on the corporate side where the spreads continue to be very thin and we have been rather selective",
+          "speaker": "Sashidhar Jagdishan",
+          "turn": 2
+        }
+      ]
+    }
+  ],
+  "tone": {
+    "label": "very_positive",
+    "score": 0.78,
+    "llm_label": "positive",
+    "llm_score": 0.8,
+    "lexicon": {
+      "prepared_remarks": 0.412,
+      "qa_answers": 0.778,
+      "overall": 0.734,
+      "hedging_per_1k_words": 3.4,
+      "positive_hits": 124,
+      "negative_hits": 19
+    },
+    "rationale": "Management used highly confident language, describing the team as 'gung-ho' and 'energized', while remaining 'sanguine' about weathering external challenges.",
+    "shift_in_qa": null,
+    "evidence": [
+      {
+        "quote": "I think good times are here to come and we stay committed towards customer and other stakeholders in terms of what HDFC Bank has always been to all these stakeholders over these last 30 years",
+        "speaker": "Sashidhar Jagdishan",
+        "turn": 2
+      },
+      {
+        "quote": "I think the country has weathered these reasonably well. I think we continue to remain very sanguine. We are prepared for as the country and hence as a company in terms of weathering any such challenges in the near future",
+        "speaker": "Sashidhar Jagdishan",
+        "turn": 2
+      },
+      {
+        "quote": "So we feel confident of working through this process on the reserves",
+        "speaker": "Srinivasan Vaidyanathan",
+        "turn": 43
+      }
+    ]
+  },
+  "comparison": null,
+  "participants": {
+    "management": [
+      {
+        "name": "Sashidhar Jagdishan",
+        "designation": "MANAGING DIRECTOR",
+        "firm": null
+      },
+      {
+        "name": "And Chief Executive Officer",
+        "designation": "HDFC BANK LIMITED",
+        "firm": null
+      },
+      {
+        "name": "Kaizad Bharucha",
+        "designation": "DEPUTY MANAGING",
+        "firm": null
+      },
+      {
+        "name": "Director",
+        "designation": "HDFC BANK LIMITED",
+        "firm": null
+      },
+      {
+        "name": "Srinivasan Vaidyanathan",
+        "designation": "CHIEF FINANCIAL",
+        "firm": null
+      }
+    ],
+    "analysts": []
+  },
+  "quality": {
+    "pages": 17,
+    "words": 9189,
+    "ocr_used": false,
+    "ocr_pages": [],
+    "speaker_turns": 69,
+    "chunks": 2,
+    "facts_extracted": 35,
+    "facts_verified": 34,
+    "facts_rejected": 1,
+    "final_items": 29,
+    "final_items_dropped": 0,
+    "grounding_rate": 0.971,
+    "reduce_strategy": "single",
+    "models": {
+      "models": "gemini-3-flash-preview, gemini-3.5-flash-lite"
+    },
+    "llm_calls": 14,
+    "prompt_version": "v3",
+    "processing_seconds": 14912.29,
+    "warnings": []
+  },
+  "generated_at": "2026-11-27T00:57:36+05:30"
+}

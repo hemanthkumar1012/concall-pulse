@@ -1,0 +1,106 @@
+{
+  "company": "HDFC Bank Limited",
+  "scrip_code": "500180",
+  "nse_symbol": "HDFCBANK",
+  "quarter": "Q1 FY27",
+  "call_date": "2026-07-18",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_24072026154746_SEintimationTranscriptofearningscall18jul2026.pdf",
+  "tldr": [
+    "Deposit growth exceeded historical Q1 trends, leading to market share gains on both incremental and stock bases.",
+    "Management targets a CASA ratio of 38% to 40% over time and expects long-term profit growth to meet or exceed balance sheet growth.",
+    "Key risks include intense corporate competition with thin spreads, weather-related disruptions from El Nino, and geopolitical tensions in West Asia."
+  ],
+  "management_commentary": [
+    "Deposit growth is performing better than historical Q1 trends, with granular deposit rates remaining reasonably stable while non-retail costs stay elevated.",
+    "Advances have maintained a strong trajectory over the last three to four quarters, and the bank is prepared to accelerate growth.",
+    "Early branch vintages are matching the productivity of legacy branches, with current branch metrics reaching INR 330 crores per branch.",
+    "New account acquisition was intentionally slowed to implement algorithms and guardrails against fraud and mule accounts.",
+    "There is significant opportunity for deeper penetration in time deposits, as only 14% of current customers currently hold them.",
+    "Adjusted for one-time items like HDB gains and floating provisions, profit growth for the previous year was 9.8%.",
+    "Disbursements under the ECLGS 5.0 scheme reached INR 14,000 crores as of June 30th."
+  ],
+  "guidance": [
+    "The bank aims to return the CASA ratio to pre-merger levels of approximately 38% to 40% over time.",
+    "Management expects profit growth to be at or above balance sheet growth in the longer term."
+  ],
+  "segment_performance": [
+    {
+      "segment": "Corporate and Wholesale",
+      "notes": "Advances in this segment grew by approximately 18%."
+    },
+    {
+      "segment": "MSME",
+      "notes": "Business banking, the largest component of the MSME segment, grew by 22.3%."
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "CASA ratio",
+      "value": "34%",
+      "context": null
+    },
+    {
+      "metric": "Customer relationships",
+      "value": "102 million",
+      "context": null
+    },
+    {
+      "metric": "Retail asset mix",
+      "value": "52%",
+      "context": null
+    },
+    {
+      "metric": "Per branch metrics",
+      "value": "INR 330 crores",
+      "context": "current"
+    },
+    {
+      "metric": "Per branch metrics",
+      "value": "INR 266 crores",
+      "context": "FY'23"
+    },
+    {
+      "metric": "Provision coverage ratio",
+      "value": "66%",
+      "context": null
+    },
+    {
+      "metric": "Borrowing maturities",
+      "value": "INR 40,000 crores to INR 50,000 crores",
+      "context": "Next couple of years"
+    },
+    {
+      "metric": "ECLGS 5.0 disbursements",
+      "value": "INR 14,000 crores",
+      "context": "As of 30th June"
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "Have margins bottomed out and what is the status of the Whole-Time Director appointment?",
+      "answer": "Management identified cost of funds as the primary margin opportunity, with a potential 40 to 50 basis point benefit depending on liquidity. The director appointment is currently being processed by the Board.",
+      "asked_by": "Mahrukh Adajania, Tara Capital Partners"
+    },
+    {
+      "question": "Why has incremental market share for savings accounts flatlined despite branch additions?",
+      "answer": "The slowdown in account acquisition was a deliberate strategy to filter for quality and prevent fraud/mule accounts; meanwhile, early branch vintages are performing at legacy productivity levels.",
+      "asked_by": "Pranav Gundlapalle, Bernstein"
+    },
+    {
+      "question": "Can you quantify the benefit from maturing bonds and the impact of the ECL transition?",
+      "answer": "Approximately INR 40,000 to INR 50,000 crores in borrowings mature over the next two years, offering a 100 to 125 bps rate benefit when replaced by time deposits. The ECL transition impact is not expected to be material.",
+      "asked_by": "Abhishek Murarka, HSBC"
+    },
+    {
+      "question": "How much has the cost of funds changed and which segments will drive future growth?",
+      "answer": "Cost of funds remained flat sequentially but decreased 40 to 50 basis points year-on-year. Growth is expected to be driven by retail, mid-market, and corporate segments.",
+      "asked_by": "Piran Engineer, CLSA India"
+    }
+  ],
+  "risks": [
+    "Weather-related disruptions, specifically the impact of El Nino, which may affect performance in the third quarter.",
+    "Geopolitical instability in West Asia.",
+    "Intense competition in the corporate segment leading to thin spreads."
+  ]
+}

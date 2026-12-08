@@ -60,6 +60,22 @@ Open **http://127.0.0.1:8000**. On first start it fetches the latest concall of 
 
 Tesseract is optional and only needed for scanned PDFs ([Windows installer](https://github.com/UB-Mannheim/tesseract/wiki); set `TESSERACT_CMD` in `.env` if it is not on PATH).
 
+### Deploy on Render
+
+[`render.yaml`](render.yaml) describes the service for [Render](https://render.com): the same Dockerfile on the free plan, Singapore region, health check on `/api/health`. Create it as a Blueprint (or a Docker web service pointing at this repo), then set two values on the service's **Environment** page:
+
+| Variable | What it is |
+|---|---|
+| `GEMINI_API_KEY` | your Gemini key; without it the service still serves the samples, but new filings are not summarised |
+| `ADMIN_TOKEN` | any long random string; Ask, Backfill, Retry, recompute-comparison and webhook registration need it in an `X-Admin-Token` header (the UI asks for it once and keeps it in that browser). Reading summaries and search stay open to everyone |
+
+What the free plan changes, and how the settings in `render.yaml` deal with it:
+
+* **No disk between restarts.** `SEED_SAMPLES=true` loads `samples/` into the empty database on every start, so the UI has real summaries straight away, the first-start bootstrap skips those companies, and the same transcript filed again is de-duplicated by its PDF hash instead of being summarised twice.
+* **Sleeps after 15 idle minutes**, which would stop the watcher. `KEEP_AWAKE=true` pings the service's own public URL every 10 minutes. That uses about 744 of the 750 free instance hours a month, so it suits one free service per workspace.
+* **512 MB of memory.** One pipeline worker and one LLM call at a time.
+* **Not an Indian IP.** BSE refuses most foreign addresses and NSE often blocks cloud servers. `/api/health` shows each source's state; if both are blocked, the deployment still serves the samples, search and the UI, and new filings are best processed from an Indian connection (`make_samples.bat`, then push `samples/`).
+
 ### CLI
 
 ```bash
@@ -355,7 +371,7 @@ They come from the pipeline itself: `make_samples.bat` (or `make samples`) runs 
 ## 11. Tests
 
 ```bash
-python -m pytest            # 112 tests, all offline, under 30 seconds
+python -m pytest            # 121 tests, all offline
 ```
 
 No test touches the network. Fixtures are synthetic: transcripts for a fictional company for two quarters (cover letter, running headers, page numbers, participants, Q&A), a two-column page, an audio-only letter, a scanned page and NSE/BSE/XBRL payloads ([`scripts/make_fixtures.py`](scripts/make_fixtures.py)).
@@ -377,7 +393,7 @@ No test touches the network. Fixtures are synthetic: transcripts for a fictional
 * **Speaker detection is heuristic.** Odd layouts (names on their own line, no labels) give coarser turns and weaker Q&A attribution.
 * **The lexicon tone score is simple**; it is a sanity check beside the LLM view, not a research-grade model.
 * **Provisional audio summaries rest on a model transcription.** They are grounded against that transcription, not the official text, and are clearly marked until the transcript arrives. Video-site links are not transcribed.
-* **No authentication.** The API is meant for a single user on their own machine (it binds to 127.0.0.1). Put it behind auth before exposing it, especially the webhook registration endpoint.
+* **One shared admin key, not user accounts.** Run locally, the API binds to 127.0.0.1 and has no auth. Exposed publicly, set `ADMIN_TOKEN`: every action that writes or spends Gemini quota then needs it, while reading stays open. Search still embeds each query with Gemini when embeddings are on (it falls back to keyword search if that quota runs out).
 * **Single instance**, as above.
 
 ---
@@ -412,7 +428,8 @@ concall/
   storage/db.py SQLite
   cli.py        command line
 config/companies.yaml   watch-list
-samples/                sample outputs
+samples/                sample outputs (HDFC Bank and Infosys, Q1 FY27)
+render.yaml             Render Blueprint (free plan, Docker)
 scripts/                ws_client.py (example subscriber), make_fixtures.py
-tests/                  112 offline tests
+tests/                  121 offline tests
 ```

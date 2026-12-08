@@ -132,7 +132,7 @@ class SearchIndex:
             return self._bm25
 
     def index_summary(self, summary_id: int, company_key: str, period_label: str | None,
-                      call_date: str | None, turns: list[Turn]) -> int:
+                      call_date: str | None, turns: list[Turn], embed: bool = True) -> int:
         rows = make_passages(turns)
         for r in rows:
             r.update(summary_id=summary_id, company_key=company_key, period_label=period_label, call_date=call_date)
@@ -141,7 +141,7 @@ class SearchIndex:
             self._bm25 = None  # cheap to rebuild; keeps deletes simple
             self._vectors = None
             ids = self.store.add_passages(rows)
-        if self.llm is not None and ids:
+        if embed and self.llm is not None and ids:
             self._embed(list(zip(ids, (r["text"] for r in rows))))
         return len(ids)
 

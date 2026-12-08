@@ -1,0 +1,35 @@
+# Render Blueprint (https://render.com/docs/blueprint-spec): one web service built from the Dockerfile.
+#
+# The free plan keeps no disk between restarts, so the committed samples are loaded on every start
+# (SEED_SAMPLES) and the watcher picks up new filings from there. KEEP_AWAKE pings the service's own
+# public URL every 10 minutes so the watcher is not put to sleep after 15 idle minutes.
+services:
+  - type: web
+    name: concall-pulse
+    runtime: docker
+    plan: free
+    region: singapore              # the closest Render region to India
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false                # asked for when the Blueprint is created, never committed
+      - key: ADMIN_TOKEN
+        generateValue: true        # admin key for Ask, Backfill, Retry and webhooks (see the Environment page)
+      - key: REQUIRE_ADMIN
+        value: "true"
+      - key: PORT
+        value: "8000"
+      - key: DATA_DIR
+        value: /app/data
+      - key: SEED_SAMPLES
+        value: "true"
+      - key: KEEP_AWAKE
+        value: "true"
+      - key: PIPELINE_WORKERS      # 512 MB on the free plan: one transcript at a time
+        value: "1"
+      - key: LLM_CONCURRENCY
+        value: "1"
+      - key: LOG_FORMAT
+        value: json

@@ -27,8 +27,32 @@
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private mode etc. */ } },
   };
 
-  async function api(path, opts) {
-    const res = await fetch(path, opts);
+  // On a public deployment, actions that write or spend the Gemini quota (Ask, Backfill, Retry, webhooks)
+  // need the admin key; browsing, search and summaries stay open. The key is kept in this browser only.
+  const ADMIN_KEY = "concall.adminKey";
+  async function api(path, opts, retried) {
+    const key = local.get(ADMIN_KEY, "");
+    const req = { ...(opts || {}) };
+    if (key) req.headers = { ...(req.headers || {}), "X-Admin-Token": key };
+    const res = await fetch(path, req);
+    if (res.status === 401) {
+      let body = {};
+      try { body = await res.clone().json(); } catch { /* not JSON */ }
+      if (body.admin_required) {
+        if (retried) local.set(ADMIN_KEY, "");
+        const entered = window.prompt(`${retried ? "That key did not work. " : ""}This action needs the admin key. Enter it to continue:`, "");
+        if (entered && entered.trim()) {
+          local.set(ADMIN_KEY, entered.trim());
+          return api(path, opts, true);
+        }
+        throw new Error("This action needs the admin key. Browsing, search and the summaries are open to everyone.");
+      }
+    }
+    if (res.status === 403) {
+      let body = {};
+      try { body = await res.clone().json(); } catch { /* not JSON */ }
+      if (body.admin_required) throw new Error(body.error);
+    }
     if (!res.ok) throw new Error(`${res.status} ${await res.text()}`);
     return (res.headers.get("content-type") || "").includes("json") ? res.json() : res.text();
   }
@@ -437,7 +461,8 @@
       return;
     }
     const retry = ev.target.closest("[data-retry]");
-    if (retry) api(`/api/filings/${retry.dataset.retry}/retry`, { method: "POST" }).then(showFilings);
+    if (retry) api(`/api/filings/${retry.dataset.retry}/retry`, { method: "POST" }).then(showFilings)
+      .catch((e) => toast(`<b>Retry failed</b><br>${esc(e.message)}`));
   });
   $("#search").addEventListener("input", renderCompanies);
   $("#search-form").addEventListener("submit", (ev) => {

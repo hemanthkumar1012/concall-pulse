@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import asyncio
 import contextlib
+import hmac
 import json
 import logging
 from datetime import date, timedelta
@@ -53,6 +54,27 @@ async def _body(request: Request) -> dict:
 def _split(value: str | None) -> list[str] | None:
     items = [x.strip().upper() for x in (value or "").split(",") if x.strip()]
     return items or None
+
+
+def admin_denied(request: Request, rt: Runtime) -> Response | None:
+    """None when the caller may run an admin action (writes, or anything that spends LLM quota).
+
+    Off unless ADMIN_TOKEN or REQUIRE_ADMIN is set, so a local single-user run behaves as before.
+    The key goes in `X-Admin-Token` or `Authorization: Bearer <key>`.
+    """
+    settings = rt.settings
+    if not settings.require_admin:
+        return None
+    if not settings.admin_token:
+        return JSONResponse({"error": "admin actions are turned off on this deployment (no ADMIN_TOKEN set)",
+                             "admin_required": True}, status_code=403)
+    given = request.headers.get("x-admin-token") or ""
+    auth = request.headers.get("authorization") or ""
+    if not given and auth.lower().startswith("bearer "):
+        given = auth[7:].strip()
+    if given and hmac.compare_digest(given.encode("utf-8"), settings.admin_token.encode("utf-8")):
+        return None
+    return JSONResponse({"error": "this action needs the admin key", "admin_required": True}, status_code=401)
 
 
 def create_app(rt: Runtime, start_background: bool = True) -> Starlette:
@@ -165,6 +187,8 @@ def create_app(rt: Runtime, start_background: bool = True) -> Starlette:
         if not row:
             return _error("summary not found", 404)
         if request.method == "POST" or not await asyncio.to_thread(rt.store.get_comparison, row["id"]):
+            if (denied := admin_denied(request, rt)) is not None:
+                return denied
             result = await asyncio.to_thread(rt.pipeline.compare_for, row["id"])
             if result is None:
                 return _error("no earlier quarter of this company has been summarised yet", 404)
@@ -182,6 +206,8 @@ def create_app(rt: Runtime, start_background: bool = True) -> Starlette:
         return _json({"query": q, "hits": hits})
 
     async def ask(request: Request) -> Response:
+        if (denied := admin_denied(request, rt)) is not None:
+            return denied
         body = await _body(request)
         question = str(body.get("question") or "").strip()
         if not question:
@@ -200,6 +226,8 @@ def create_app(rt: Runtime, start_background: bool = True) -> Starlette:
         return _json(rows)
 
     async def retry_filing(request: Request) -> Response:
+        if (denied := admin_denied(request, rt)) is not None:
+            return denied
         ann_id = int(request.path_params["ann_id"])
         if not await asyncio.to_thread(rt.store.get_announcement, ann_id):
             return _error("filing not found", 404)
@@ -216,6 +244,8 @@ def create_app(rt: Runtime, start_background: bool = True) -> Starlette:
         return _json(await asyncio.to_thread(rt.store.events_since, since, limit))
 
     async def backfill(request: Request) -> Response:
+        if (denied := admin_denied(request, rt)) is not None:
+            return denied
         body = await _body(request)
         keys = [k.upper() for k in body.get("companies") or []] or [c.key for c in rt.registry.watchlist()]
         companies = [rt.registry.get(k) for k in keys]
@@ -241,6 +271,8 @@ def create_app(rt: Runtime, start_background: bool = True) -> Starlette:
     # --- webhooks ---
 
     async def webhooks(request: Request) -> Response:
+        if (denied := admin_denied(request, rt)) is not None:
+            return denied
         if request.method == "GET":
             hooks = await asyncio.to_thread(rt.store.webhooks)
             for h in hooks:
@@ -255,6 +287,8 @@ def create_app(rt: Runtime, start_background: bool = True) -> Starlette:
         return _json({"id": hook_id, "url": url}, 201)
 
     async def webhook_item(request: Request) -> Response:
+        if (denied := admin_denied(request, rt)) is not None:
+            return denied
         hook_id = int(request.path_params["hook_id"])
         if request.method == "DELETE":
             ok = await asyncio.to_thread(rt.store.delete_webhook, hook_id)

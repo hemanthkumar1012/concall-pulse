@@ -1,0 +1,159 @@
+{
+  "company": "Infosys Limited",
+  "scrip_code": "500209",
+  "nse_symbol": "INFY",
+  "quarter": "Q1 FY27",
+  "call_date": "2026-07-23",
+  "source": "BSE",
+  "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/95f8af86-dc92-49dc-a7cf-ecce287f8cce.pdf",
+  "tldr": [
+    "Infosys revised its FY constant currency revenue growth guidance downward to 1.5% to 3% due to macro uncertainty and uneven demand.",
+    "Q1 revenue grew 2.4% year-on-year and 1% quarter-on-quarter in constant currency terms, with operating margins at 21.1%.",
+    "The company announced that CEO Salil Parekh's term ends March 31, 2027, with Ashiss Dash appointed as successor effective April 1, 2027.",
+    "Management reported continued challenges in the Retail and Communication segments while Financial Services and Energy/Utilities are expected to outpace company average growth."
+  ],
+  "management_commentary": [
+    "Salil Parekh's term as CEO concludes on March 31, 2027, with Ashiss Dash succeeding him starting April 1, 2027.",
+    "Infosys decided against entering the AI infrastructure and data center business after a balance sheet review.",
+    "Clients continue prioritizing investments in AI, modernization, cloud, and productivity while remaining selective with discretionary spending.",
+    "Gross margins improved by 60 basis points sequentially despite lower-than-expected growth.",
+    "Utilization excluding trainees rose 1.9% sequentially to 84.9% due to a strong focus on operational efficiency.",
+    "DSO reduced by 4 days sequentially to 63 days, and the balance sheet remains strong and debt-free.",
+    "Attrition increased slightly to 13%, remaining in line with Q1 seasonality.",
+    "Management views other companies launching AI services as a positive reaffirmation of Infosys's long-term relevance."
+  ],
+  "guidance": [
+    "Infosys revised its FY constant currency revenue growth guidance to 1.5% to 3%.",
+    "Operating margin guidance was maintained at 20% to 22%.",
+    "Financial Services and EURS are expected to deliver higher than company average growth for the rest of the year.",
+    "Infosys plans to recruit 20,000 college graduates this year.",
+    "Effective tax rate for the year is expected to be in the range of 29% to 30%."
+  ],
+  "segment_performance": [
+    {
+      "segment": "Financial Services",
+      "notes": "Expected to grow higher than the average growth within the company."
+    },
+    {
+      "segment": "Energy and Utilities",
+      "notes": "Expected to see growth similar to Financial Services."
+    },
+    {
+      "segment": "Retail",
+      "notes": "Continues to experience constraints and challenges with no pickup in growth yet."
+    },
+    {
+      "segment": "Manufacturing",
+      "notes": "Grew very well at close to 1.5% or slightly over 1.5% despite an impact from a large client."
+    },
+    {
+      "segment": "Communication",
+      "notes": "Continues to see challenges alongside Retail."
+    },
+    {
+      "segment": "Life Sciences",
+      "notes": "Will see benefits coming on the back of the acquisition in Healthcare and Life Sciences."
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "revenue growth",
+      "value": "2.4% Y-on-Y and 1% Q-on-Q",
+      "context": "Q1"
+    },
+    {
+      "metric": "AI services revenue share",
+      "value": "8.2%",
+      "context": "Q1"
+    },
+    {
+      "metric": "large deals TCV",
+      "value": "$3.6 bn",
+      "context": "Q1"
+    },
+    {
+      "metric": "large deals net new share",
+      "value": "61%",
+      "context": "Q1"
+    },
+    {
+      "metric": "operating margin",
+      "value": "21.1%",
+      "context": "Q1"
+    },
+    {
+      "metric": "free cash flow",
+      "value": "$955 mn",
+      "context": "Q1"
+    },
+    {
+      "metric": "earnings per share growth",
+      "value": "15%",
+      "context": "15% Y-on-Y"
+    },
+    {
+      "metric": "Net new business from consolidation deals",
+      "value": "$700 mn",
+      "context": null
+    },
+    {
+      "metric": "College graduates recruited in first quarter",
+      "value": "4,000",
+      "context": "Q1"
+    },
+    {
+      "metric": "Currency depreciation margin impact",
+      "value": "15 to 17 bps",
+      "context": null
+    },
+    {
+      "metric": "Non-U.S. revenue share",
+      "value": "45%",
+      "context": null
+    },
+    {
+      "metric": "Q1 revenues",
+      "value": "$5,082 mn",
+      "context": "Q1"
+    },
+    {
+      "metric": "EPS",
+      "value": "INR19.19",
+      "context": "Q1"
+    },
+    {
+      "metric": "Consolidated cash and cash equivalents",
+      "value": "$3.9 bn",
+      "context": "end of the quarter"
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "Ritu Singh asked about the reason for Salil's departure and guidance reduction, environment weakness, competitor pricing, H2 expectations, and AI revenue progress.",
+      "answer": "Salil Parekh explained his journey and transition, highlighted strong double-digit Q-on-Q AI growth, noted macro uncertainty and a one-time client impact, and stated normal seasonality for H2.",
+      "asked_by": "Ritu Singh, CNBC TV18"
+    },
+    {
+      "question": "Reshab Shaw asked about Salil's biggest achievement, TCV conversion, and whether AI revenue is lumpy.",
+      "answer": "Salil Parekh stated that TCV conversion rates remain steady with consolidation deals converting quicker, and while AI revenue can fluctuate quarter-on-quarter, its secular trend shows strong double-digit growth.",
+      "asked_by": "Reshab Shaw, Moneycontrol"
+    },
+    {
+      "question": "Avik Das asked which macro areas led to the guidance cut, whether Infosys would enter AI infrastructure, his most challenging tenure period, and margin sustainability after hikes.",
+      "answer": "Salil Parekh explained the macro is more uneven than anticipated and noted Infosys won't enter data center building, while Jayesh Sanghrajka confirmed confidence in maintaining the 20% to 22% margin band.",
+      "asked_by": "Avik Das, Business Standard"
+    },
+    {
+      "question": "Haripriya Suresh asked about vertical color, AI portfolio deflation, and the adoption of outcome-based pricing.",
+      "answer": "Salil Parekh noted Financial Services and Energy/Utilities are expected to grow above average while Retail faces constraints, mentioned unquantified portfolio compression, and discussed outcome-based pricing trends.",
+      "asked_by": "Haripriya Suresh, Reuters"
+    }
+  ],
+  "risks": [
+    "The macroeconomic environment remains uncertain and uneven, prompting a downward revision in revenue growth guidance.",
+    "Communication and Retail segments continue to see challenges and lack a pickup in growth.",
+    "Lower on-site mix presents additional headwinds compared to last year due to the derisking conscious decision.",
+    "Uncertainty and geopolitical instability are causing client hesitancy in Financial Services.",
+    "Geopolitics, inflation, and tariffs are keeping consumer spend muted and budgets tightly controlled in Retail and CPG."
+  ]
+}

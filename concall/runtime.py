@@ -49,6 +49,7 @@ class Runtime:
         self.webhooks = WebhookDispatcher(self.store, self.bus, session=webhook_session)
         self.webhooks.register_from_settings(settings.webhook_urls, settings.webhook_secret)
         self.started_at = time.time()
+        self.seeded_samples = 0
         self._stop = asyncio.Event()
         self._tasks: list[asyncio.Task] = []
 
@@ -71,8 +72,13 @@ class Runtime:
     async def start(self, watch: bool = True) -> None:
         self.bus.bind_loop(asyncio.get_running_loop())
         self._stop = asyncio.Event()
+        if self.settings.seed_samples and not self.settings.demo_mode:
+            # before the watcher, so the first-start bootstrap skips companies the samples already cover
+            await asyncio.to_thread(self._seed_samples)
         await self.pipeline.start()
         self._tasks.append(asyncio.create_task(self.webhooks.run(self._stop), name="webhooks"))
+        if self.settings.keep_awake_url:
+            self._tasks.append(asyncio.create_task(self._keep_awake(self.settings.keep_awake_url), name="keep-awake"))
         if self.settings.demo_mode:
             from .demo import run_demo
 
@@ -85,6 +91,32 @@ class Runtime:
                                              "scope": self.settings.watch_scope, "demo": self.settings.demo_mode})
         log.info("concall pulse %s up: sources=%s scope=%s llm=%s", __version__, ",".join(self.clients) or "-",
                  self.settings.watch_scope, "on" if self.summarizer else "off")
+
+    def _seed_samples(self) -> None:
+        from .demo import seed_store
+
+        try:
+            self.seeded_samples = sum(1 for *_, inserted in seed_store(self) if inserted)
+        except Exception as exc:  # pragma: no cover - samples are an extra, never a reason not to start
+            log.warning("loading samples failed: %s", exc)
+
+    async def _keep_awake(self, base_url: str) -> None:
+        # free hosts (Render) stop a service after ~15 idle minutes, which would also stop the watcher;
+        # a request through the public URL now and then counts as traffic
+        import requests
+
+        url = base_url.rstrip("/") + "/api/health"
+        log.info("keep-awake: pinging %s every %.0fs", url, self.settings.keep_awake_interval)
+        while not self._stop.is_set():
+            try:
+                await asyncio.wait_for(self._stop.wait(), timeout=self.settings.keep_awake_interval)
+                return
+            except asyncio.TimeoutError:
+                pass
+            try:
+                await asyncio.to_thread(requests.get, url, timeout=30)
+            except Exception as exc:
+                log.debug("keep-awake ping failed: %s", exc)
 
     async def _embed_backlog(self) -> None:
         # passages whose embedding failed earlier (rate limit, outage) get another go every 10 minutes
@@ -123,6 +155,10 @@ class Runtime:
             "now": now_ist().isoformat(timespec="seconds"),
             "uptime_seconds": round(time.time() - self.started_at, 1),
             "demo_mode": self.settings.demo_mode,
+            "deployment": {"admin_protected": self.settings.require_admin,
+                           "admin_enabled": bool(self.settings.admin_token),
+                           "seeded_samples": self.seeded_samples,
+                           "keep_awake": bool(self.settings.keep_awake_url)},
             "watch_scope": self.settings.watch_scope,
             "watchlist": [c.key for c in self.registry.watchlist()],
             "sources": {name: client.health() for name, client in self.clients.items()},

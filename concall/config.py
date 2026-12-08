@@ -94,6 +94,13 @@ class Settings:
     workers: int = 2
     demo_mode: bool = False
 
+    # public deployment
+    admin_token: str | None = None          # required for actions that write or spend LLM quota
+    require_admin: bool = False             # lock those actions even when no token is set
+    seed_samples: bool = False              # load samples/ into an empty database on start
+    keep_awake_url: str | None = None       # ping this URL so a free host does not put the service to sleep
+    keep_awake_interval: float = 600.0
+
     # watcher
     sources: list[str] = field(default_factory=lambda: ["nse", "bse"])
     watch_scope: str = "watchlist"          # watchlist | all
@@ -190,6 +197,12 @@ class Settings:
         s.log_format = _env("LOG_FORMAT", s.log_format) or s.log_format
         s.workers = _int("PIPELINE_WORKERS", s.workers)
         s.demo_mode = _bool("DEMO_MODE", s.demo_mode)
+        s.admin_token = _env("ADMIN_TOKEN")
+        s.require_admin = _bool("REQUIRE_ADMIN", s.require_admin) or bool(s.admin_token)
+        s.seed_samples = _bool("SEED_SAMPLES", s.seed_samples)
+        # Render sets RENDER_EXTERNAL_URL; KEEP_AWAKE=true pings it, KEEP_AWAKE_URL picks any other address
+        s.keep_awake_url = _env("KEEP_AWAKE_URL") or (_env("RENDER_EXTERNAL_URL") if _bool("KEEP_AWAKE", False) else None)
+        s.keep_awake_interval = _float("KEEP_AWAKE_INTERVAL_SECONDS", s.keep_awake_interval)
 
         s.sources = [x.lower() for x in _list("SOURCES", s.sources)]
         s.watch_scope = (_env("WATCH_SCOPE", s.watch_scope) or s.watch_scope).lower()

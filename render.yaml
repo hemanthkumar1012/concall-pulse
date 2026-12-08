@@ -8,7 +8,10 @@ services:
     name: concall-pulse
     runtime: docker
     plan: free
-    region: singapore              # the closest Render region to India
+    # Oregon, not Singapore: Gemini answers "User location is not supported" to Render's Singapore
+    # servers. From Oregon BSE answers and NSE refuses (403), so only BSE is watched; listed companies
+    # file the transcript on both exchanges, so nothing is missed.
+    region: oregon
     dockerfilePath: ./Dockerfile
     healthCheckPath: /api/health
     autoDeploy: true
@@ -19,6 +22,8 @@ services:
         generateValue: true        # admin key for Ask, Backfill, Retry and webhooks (see the Environment page)
       - key: REQUIRE_ADMIN
         value: "true"
+      - key: SOURCES
+        value: bse
       - key: PORT
         value: "8000"
       - key: DATA_DIR

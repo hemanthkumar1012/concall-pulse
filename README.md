@@ -62,7 +62,9 @@ Tesseract is optional and only needed for scanned PDFs ([Windows installer](http
 
 ### Deploy on Render
 
-[`render.yaml`](render.yaml) describes the service for [Render](https://render.com): the same Dockerfile on the free plan, Singapore region, health check on `/api/health`. Create it as a Blueprint (or a Docker web service pointing at this repo), then set two values on the service's **Environment** page:
+Live: **https://concall-pulse-us.onrender.com** (free plan, so the first visit after a quiet spell takes about a minute to wake it).
+
+[`render.yaml`](render.yaml) describes the service for [Render](https://render.com): the same Dockerfile on the free plan, Oregon region, health check on `/api/health`. Create it as a Blueprint (or a Docker web service pointing at this repo), then set two values on the service's **Environment** page:
 
 | Variable | What it is |
 |---|---|
@@ -74,7 +76,7 @@ What the free plan changes, and how the settings in `render.yaml` deal with it:
 * **No disk between restarts.** `SEED_SAMPLES=true` loads `samples/` into the empty database on every start, so the UI has real summaries straight away, the first-start bootstrap skips those companies, and the same transcript filed again is de-duplicated by its PDF hash instead of being summarised twice.
 * **Sleeps after 15 idle minutes**, which would stop the watcher. `KEEP_AWAKE=true` pings the service's own public URL every 10 minutes. That uses about 744 of the 750 free instance hours a month, so it suits one free service per workspace.
 * **512 MB of memory.** One pipeline worker and one LLM call at a time.
-* **Not an Indian IP.** BSE refuses most foreign addresses and NSE often blocks cloud servers. `/api/health` shows each source's state; if both are blocked, the deployment still serves the samples, search and the UI, and new filings are best processed from an Indian connection (`make_samples.bat`, then push `samples/`).
+* **Region.** Gemini rejects Render's Singapore servers ("User location is not supported") although Singapore is a supported country, so the service runs in Oregon. From there BSE answers and NSE refuses (403), so `SOURCES=bse`: listed companies file each transcript on both exchanges, so watching BSE alone misses nothing. `/api/health` shows each source's state; if a source starts refusing, the deployment still serves the samples, search and the UI, and new filings can be processed from an Indian connection (`make_samples.bat`, then push `samples/`).
 
 ### CLI
 
